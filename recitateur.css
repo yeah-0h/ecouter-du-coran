@@ -19,6 +19,10 @@ body
   align-items: center;
 }
 
+@view-transition {
+  navigation: auto;
+}
+
 .box
 {
   margin: 0 auto;

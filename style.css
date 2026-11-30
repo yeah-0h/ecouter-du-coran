@@ -4,11 +4,18 @@
   font-style: normal;
 }
 
+@view-transition {
+  navigation: auto;
+}
+
+
  #titre {
   font-family: "Archivo Black", sans-serif;
   font-weight: 400;
   font-style: normal;
-  
+  text-shadow: 0 0 20px yellow;
+    text-shadow: 0 0 30px yellow;
+    text-shadow: 0 0 40px yellow;
   
 }
 .background
@@ -23,17 +30,16 @@ background-repeat: no-repeat;
 background-size: cover;
 color: #d9a74d;
 text-align: center;
-text-shadow: 0 0 6px yellow;
-text-shadow: 0 0 20px yellow;
-text-shadow: 0 0 30px yellow;
+
+
 
 
 }
 
-#logo
-{
-  width: 300px;filter: drop-shadow( 0 0 6px yellow);
-}
+#logo{
+  width: 300px;filter: }
+
+
 
 main
 {
@@ -57,6 +63,16 @@ nav li{
     flex: 0 0 50px;
 }
 
+li
+{
+    cursor: pointer;
+    transition: 150ms ease;
+}
+li:hover
+{
+    scale: 1.1;
+}
+
 #image-1
 {
     width: 100px;
@@ -69,9 +85,21 @@ fieldset
     width: calc(100% - 50px);
     margin-left: auto;
     margin-right: auto;
+    text-shadow: 0 0 10px yellow;
+    
+    
 }
+
 
 
 figcaption{
     filter: drop-shadow(0 0 6px yellow);
+    text-shadow: 0 0 10px yellow;
+    text-shadow: 0 0 20px yellow;
+    text-shadow: 0 0 30px yellow;
+    text-shadow: 0 0 40px yellow;
+
+
+
+
 }
